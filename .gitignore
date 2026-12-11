@@ -1,0 +1,18 @@
+# Maven build output
+target/
+
+# Runtime SQLite database & server logs (auto-generated on first run)
+*.db
+*.db-wal
+*.db-shm
+server.log
+*.csv
+
+# IDE & OS files
+.idea/
+*.iml
+.vscode/
+.settings/
+.classpath
+.project
+.DS_Store
